@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#191b18">
+  <meta name="description" content="Explore an illustrative 2BHK film, a chaptered walkthrough and an interactive reference floor plan.">
+  <title>Residence 02 — The 2BHK Experience</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#floor-plan">Skip to floor plan</a>
+  <main>
+    <section class="hero" id="tour" aria-labelledby="hero-title">
+      <video id="tour-video" class="hero-video" src="2bhk-tour.mp4" muted loop playsinline preload="auto" aria-label="Cinematic animation of the residence"></video>
+      <div class="hero-shade" aria-hidden="true"></div>
+      <header class="site-header">
+        <a class="brand" href="#tour" aria-label="Residence 02, back to tour">
+          <svg class="brand-mark" viewBox="0 0 42 42" fill="none" aria-hidden="true"><path d="M4 35V15L21 5l17 10v20H4Z M12 35V20l9-5 9 5v15 M21 15v20" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          <span>Residence <strong>02</strong><small>THE 2BHK EXPERIENCE</small></span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu <span aria-hidden="true">☰</span></button>
+        <nav id="site-nav" aria-label="Main navigation">
+          <a class="nav-link active" href="#tour">Film tour</a>
+          <a class="nav-link" href="#walkthrough">Walkthrough</a>
+          <a class="nav-link" href="#floor-plan">Floor plan</a>
+        </nav>
+      </header>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="line"></span> VISUAL RESIDENCE TOUR</div>
+        <h1 id="hero-title">The 2BHK <em>Experience.</em></h1>
+        <p>A cinematic look inside. Explore the illustrative AI film and reference floor plan.</p>
+        <a class="primary-link" href="#walkthrough">Start walkthrough <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="media-bar">
+        <div class="media-label"><span class="live-dot" aria-hidden="true"></span><span>AI FILM</span><span class="media-divider"></span><span class="muted-label">ILLUSTRATIVE · MUTED LOOP</span></div>
+        <button id="play-toggle" class="play-toggle" type="button" aria-label="Play tour video"><span class="play-icon" aria-hidden="true">▶</span><span class="play-text">Play film</span></button>
+      </div>
+    </section>
+    <section class="walkthrough-section" id="walkthrough" aria-labelledby="walkthrough-title">
+      <div class="walkthrough-heading">
+        <div class="eyebrow accent"><span class="line"></span> ROOM BY ROOM <span class="section-index">/ 02</span></div>
+        <h2 id="walkthrough-title">The <em>walkthrough.</em></h2>
+        <p class="intro">Follow the extended AI-generated film, or jump directly to a scene.</p>
+      </div>
+      <div class="walkthrough-grid">
+        <div class="player-card">
+          <video id="walkthrough-video" controls playsinline preload="metadata" aria-label="Illustrative room-by-room walkthrough video">
+            <source src="2bhk-walkthrough-16s.mp4" type="video/mp4">
+            Your browser does not support MP4 video. <a href="2bhk-walkthrough-16s.mp4">Open the local walkthrough</a>.
+          </video>
+          <div class="player-caption"><span class="live-dot" aria-hidden="true"></span> AI-GENERATED FILM <span>·</span> ILLUSTRATIVE</div>
+          <p id="player-status" class="player-status" role="status"></p>
+        </div>
+        <div class="chapter-panel" aria-label="Walkthrough chapters">
+          <h3>Film chapters</h3>
+          <p>Choose a scene to start playback there.</p>
+          <div class="chapter-list">
+            <button type="button" class="chapter-button current" data-time="0" aria-current="true"><span class="chapter-time">00:00</span><span>Overview</span></button>
+            <button type="button" class="chapter-button" data-time="5"><span class="chapter-time">00:05</span><span>Living room &amp; kitchen</span></button>
+            <button type="button" class="chapter-button" data-time="9.5"><span class="chapter-time">00:09.5</span><span>Primary bedroom</span></button>
+            <button type="button" class="chapter-button" data-time="14"><span class="chapter-time">00:14</span><span>Washroom</span></button>
+          </div>
+        </div>
+      </div>
+      <p class="illustration-note"><strong>Illustrative only.</strong> The AI-generated film and reference floor plan differ in their visuals. Neither is an exact representation of the property.</p>
+    </section>
+    <section class="plan-section" id="floor-plan" aria-labelledby="plan-title">
+      <div class="plan-copy">
+        <div class="eyebrow accent"><span class="line"></span> THE LAYOUT <span class="section-index">/ 03</span></div>
+        <h2 id="plan-title">A closer look<br> at the <em>plan.</em></h2>
+        <p class="intro">Explore the illustrative reference drawing. It differs from the AI film and does not show the exact property. Select a room to locate it on the plan.</p>
+        <div class="room-list" aria-label="Select a space">
+          <button type="button" class="room-button selected" data-room="living" aria-pressed="true"><span class="room-number">01</span><span>Living room</span><span class="room-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="room-button" data-room="kitchen" aria-pressed="false"><span class="room-number">02</span><span>Kitchen</span><span class="room-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="room-button" data-room="bedroom1" aria-pressed="false"><span class="room-number">03</span><span>Bedroom 1</span><span class="room-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="room-button" data-room="bedroom2" aria-pressed="false"><span class="room-number">04</span><span>Bedroom 2</span><span class="room-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="room-button" data-room="bathroom" aria-pressed="false"><span class="room-number">05</span><span>Bathroom</span><span class="room-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="room-button" data-room="study" aria-pressed="false"><span class="room-number">06</span><span>Study</span><span class="room-arrow" aria-hidden="true">↗</span></button>
+          <button type="button" class="room-button" data-room="balcony" aria-pressed="false"><span class="room-number">07</span><span>Balcony</span><span class="room-arrow" aria-hidden="true">↗</span></button>
+        </div>
+        <p id="room-status" class="room-status" aria-live="polite">Selected · Living room</p>
+        <a class="view-marker" href="#drawing">View drawing ↓</a>
+      </div>
+      <div class="plan-card" id="drawing">
+        <div class="card-head"><span>ILLUSTRATIVE REFERENCE PLAN</span><button id="zoom-open" type="button" class="zoom-button" aria-haspopup="dialog"><span aria-hidden="true">⛶</span> Expand</button></div>
+        <div class="plan-image-wrap">
+          <img src="2bhk-reference.png" alt="Two-bedroom reference floor plan showing the living room, kitchen, bedrooms, bathroom, study and balcony." width="843" height="997">
+          <div class="pins" aria-label="Floor plan locations">
+            <button class="pin selected" data-room="living" style="--x:25%;--y:68%" aria-label="Living room" aria-pressed="true">1</button>
+            <button class="pin" data-room="kitchen" style="--x:27%;--y:25%" aria-label="Kitchen" aria-pressed="false">2</button>
+            <button class="pin" data-room="bedroom1" style="--x:49%;--y:70%" aria-label="Bedroom 1" aria-pressed="false">3</button>
+            <button class="pin" data-room="bedroom2" style="--x:73%;--y:68%" aria-label="Bedroom 2" aria-pressed="false">4</button>
+            <button class="pin" data-room="bathroom" style="--x:44%;--y:40%" aria-label="Bathroom" aria-pressed="false">5</button>
+            <button class="pin" data-room="study" style="--x:61%;--y:40%" aria-label="Study" aria-pressed="false">6</button>
+            <button class="pin" data-room="balcony" style="--x:25%;--y:85%" aria-label="Balcony" aria-pressed="false">7</button>
+          </div>
+        </div>
+        <p class="card-foot">Select a numbered marker to explore the drawing.</p>
+      </div>
+    </section>
+  </main>
+  <footer><a href="#tour">Residence 02</a><span>2BHK · Visual tour &amp; floor plan</span><a href="#tour">Back to top ↑</a></footer>
+  <dialog id="plan-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-head"><h2 id="dialog-title">Floor plan</h2><div class="dialog-actions"><button id="zoom-scale" type="button" class="zoom-button" aria-pressed="false">Zoom in +</button><button id="zoom-close" type="button" class="zoom-button">Close ✕</button></div></div>
+    <div class="dialog-viewport" tabindex="0" role="region" aria-label="Scrollable floor plan"><img src="2bhk-reference.png" alt="Expanded two-bedroom reference floor plan" width="843" height="997"></div>
+  </dialog>
+</body>
+</html>
